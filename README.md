@@ -8,17 +8,10 @@ This is a Claude Code **agent** (a subagent, not a skill or plugin). It research
 git clone https://github.com/RitvikSardana/helpdesk-feature-researcher
 ```
 
-As an agent (recommended, keeps the research out of your main conversation):
+Then copy the agent file into your Claude Code agents folder:
 
 ```
 cp helpdesk-feature-researcher/helpdesk-feature-researcher.md ~/.claude/agents/
-```
-
-As a skill (runs in your main conversation, invoked with `/helpdesk-feature-researcher`):
-
-```
-mkdir -p ~/.claude/skills/helpdesk-feature-researcher
-cp helpdesk-feature-researcher/helpdesk-feature-researcher.md ~/.claude/skills/helpdesk-feature-researcher/SKILL.md
 ```
 
 ## Use
