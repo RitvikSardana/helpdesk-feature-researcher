@@ -1,0 +1,5 @@
+{
+  "name": "helpdesk-feature-researcher",
+  "description": "Agent that researches how Zendesk, Freshdesk, Zoho Desk and others implement a feature, then recommends an approach for Frappe Helpdesk.",
+  "version": "1.0.0"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "helpdesk-feature-researcher",
+  "owner": { "name": "RitvikSardana" },
+  "plugins": [
+    {
+      "name": "helpdesk-feature-researcher",
+      "source": "./",
+      "description": "Competitor research agent for Frappe Helpdesk features."
+    }
+  ]
+}
