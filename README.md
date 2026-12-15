@@ -1,17 +1,25 @@
 # helpdesk-feature-researcher
 
-A Claude Code agent that researches how Zendesk, Zoho Desk, BoldDesk, Freshdesk, Help Scout and Linear implement a feature, then recommends a functional (and optionally technical) approach for Frappe Helpdesk.
+A Claude Code prompt that researches how Zendesk, Zoho Desk, BoldDesk, Freshdesk, Help Scout and Linear implement a feature, then recommends a functional (and optionally technical) approach for Frappe Helpdesk.
 
 ## Install
 
-In Claude Code:
-
 ```
-/plugin marketplace add RitvikSardana/helpdesk-feature-researcher
-/plugin install helpdesk-feature-researcher@helpdesk-feature-researcher
+git clone https://github.com/RitvikSardana/helpdesk-feature-researcher
 ```
 
-Or without the plugin system, copy `agents/helpdesk-feature-researcher.md` into `~/.claude/agents/`.
+As an agent (recommended, keeps the research out of your main conversation):
+
+```
+cp helpdesk-feature-researcher/helpdesk-feature-researcher.md ~/.claude/agents/
+```
+
+As a skill (runs in your main conversation, invoked with `/helpdesk-feature-researcher`):
+
+```
+mkdir -p ~/.claude/skills/helpdesk-feature-researcher
+cp helpdesk-feature-researcher/helpdesk-feature-researcher.md ~/.claude/skills/helpdesk-feature-researcher/SKILL.md
+```
 
 ## Use
 
