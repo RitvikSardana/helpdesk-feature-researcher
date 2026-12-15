@@ -1,6 +1,6 @@
 # helpdesk-feature-researcher
 
-A Claude Code prompt that researches how Zendesk, Zoho Desk, BoldDesk, Freshdesk, Help Scout and Linear implement a feature, then recommends a functional (and optionally technical) approach for Frappe Helpdesk.
+This is a Claude Code **agent** (a subagent, not a skill or plugin). It researches how Zendesk, Zoho Desk, BoldDesk, Freshdesk, Help Scout and Linear implement a feature, then recommends a functional (and optionally technical) approach for Frappe Helpdesk.
 
 ## Install
 
